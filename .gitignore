@@ -1,3 +1,4 @@
 environment
 _site/*
 .DS_Store
+*~

@@ -38,7 +38,7 @@ The organizers are [Sarah Witherspoon](https://people.tamu.edu/~sjw/) and [Galen
 | April 9, 2027     |         |       |                                 |
 | April 16, 2027    |         |       | No seminar, [Texas Algebraic Geometry Symposium](https://franksottile.github.io/conferences/TAGS27/index.html) (Apr 16–18) |
 | April 23, 2027    |         |       | Note: [CombinaTexas](https://sites.google.com/tamu.edu/combinatexas-conferenece/home) (Apr 24–25)                                |
-| April 30, 2027    |         |       |  | /* Maybe: algebra meeting*/
+| April 30, 2027    |         |       |  | <!-- Maybe: algebra meeting -->
 | May 7, 2027       |         |       | No seminar, finals              |
 
 # Past Semesters

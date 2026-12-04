@@ -42,7 +42,7 @@ The organizers are [Sarah Witherspoon](https://people.tamu.edu/~sjw/) and [Galen
 | May 7, 2027       |         |       | No seminar, finals              |
 
 # Past Semesters
-- [Fall 2026](index.md)
+- [Fall 2026](2026_2.md)
 - [Spring 2026](2026_1.md)
 - [Fall 2025](2025_2.md)
 
